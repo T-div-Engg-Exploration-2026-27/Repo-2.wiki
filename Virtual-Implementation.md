@@ -1,5 +1,6 @@
 # Flowchart
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/1971ccf6-1bca-4215-8ce4-4a866665099f" />
+<img width="1536" height="1664" alt="image" src="https://github.com/user-attachments/assets/993fe720-12a8-4810-b678-9eddf3addf49" />
+
 
 # Circuit Diagram
 <img width="1365" height="768" alt="WhatsApp Image 2026-11-17 at 9 36 02 PM" src="https://github.com/user-attachments/assets/5740f61d-c79d-482c-8c4b-ffce7513f096" />
